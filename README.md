@@ -35,7 +35,7 @@ To get `export.xml`, open the Health app on the iPhone, tap your picture and cho
 
 ## Licence
 
-[MIT](LICENSE). Much of the code was written by AI coding agents (Claude Code and Codex) under my direction.
+[MIT](LICENSE).
 
 ## See also
 
